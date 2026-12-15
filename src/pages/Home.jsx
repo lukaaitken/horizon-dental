@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import HeroBanner from '../components/HeroBanner';
-import Work1 from '../assets/Building/About-Us-sm_opt.jpg';
+import Work1 from '../assets/Building/build4.jpg';
 
 export default function Home() {
   const navigate = useNavigate();
@@ -52,8 +52,7 @@ export default function Home() {
         <h2 className="text-3xl font-bold mb-12 text-center bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 bg-clip-text text-transparent">
           Meet Our Dentists
         </h2>
-        <img src={Work1} alt="Our Dentist" className="mx-auto rounded-lg shadow-md w-64" />
-        <p className="mt-4">Dr. JLo, passionate about healthy teeth and happy patients.</p>
+        <img src={Work1} alt="Our Dentist" className="mx-auto rounded-lg shadow-md w-80" />
         <button
           onClick={() => navigate("/our-dentist")}
           className="mt-6 px-6 py-2 bg-orange-500 text-white rounded hover:bg-orange-600"
